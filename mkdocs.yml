@@ -1,6 +1,6 @@
 site_name: Cloudvelous Showcase Documentation
 site_description: Master documentation hub for the Cloudvelous multi-repo microservices architecture
-site_url: https://cloudvelous.github.io/cloudvelous-showcase
+site_url: https://github.com/sl-cloud/cloudvelous-showcase
 repo_url: https://github.com/sl-cloud/cloudvelous-showcase
 repo_name: cloudvelous/cloudvelous-showcase
 
@@ -100,11 +100,10 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/cloudvelous
-    - icon: fontawesome/brands/twitter
-      link: https://twitter.com/cloudvelous
+      link: https://github.com/sl-cloud
+
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/company/cloudvelous
+      link: https://www.linkedin.com/in/steve-lee-7558775a/
 
   version:
     provider: mike
